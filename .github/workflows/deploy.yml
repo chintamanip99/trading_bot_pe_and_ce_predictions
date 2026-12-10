@@ -1,0 +1,58 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "frontend/new_bot/**"
+      - ".github/workflows/deploy.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    defaults:
+      run:
+        working-directory: frontend/new_bot
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      - run: npm install
+
+      - name: Build (Vite or Create React App)
+        env:
+          CI: "false"
+          PUBLIC_URL: /${{ github.event.repository.name }}
+        run: |
+          if grep -q '"react-scripts"' package.json; then
+            npm run build
+            echo "OUT=build" >> "$GITHUB_ENV"
+          else
+            npm run build -- --base=/${{ github.event.repository.name }}/
+            echo "OUT=dist" >> "$GITHUB_ENV"
+          fi
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: frontend/new_bot/${{ env.OUT }}
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
