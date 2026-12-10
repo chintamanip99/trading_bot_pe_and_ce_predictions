@@ -1,0 +1,20 @@
+10:52:03
+PAPER TRADE ENTRY: Long PE @ 466.35 | Qty: 35 | Value: 16322.25 | Target: 471.01 (+2%) | SL: 93.27 (-1%) | Ensemble Conf: 0.650 | Signals [LSTM:-1, CNN:0, SARIMAX:-1] | Entry Fee: 6.58 | Balance: 100143.46
+10:55:05
+PAPER TRADE EXIT PE (TARGET HIT): 466.35 → 471.50 (+1.10%) | Gross P&L: +180.25 | Exit Fee: 7.91 | Net P&L: +172.34 | Balance: 100315.80
+10:55:08
+PAPER TRADE ENTRY: Long PE @ 470.55 | Qty: 35 | Value: 16469.25 | Target: 475.26 (+2%) | SL: 94.11 (-1%) | Ensemble Conf: 0.675 | Signals [LSTM:-1, CNN:0, SARIMAX:-1] | Entry Fee: 6.59 | Balance: 100309.22
+11:03:33
+PAPER TRADE EXIT PE (TARGET HIT): 470.55 → 475.65 (+1.08%) | Gross P&L: +178.50 | Exit Fee: 7.92 | Net P&L: +170.58 | Balance: 100479.79
+11:19:50
+PAPER TRADE ENTRY: Long PE @ 475.95 | Qty: 35 | Value: 16658.25 | Target: 480.71 (+2%) | SL: 95.19 (-1%) | Ensemble Conf: 0.675 | Signals [LSTM:-1, CNN:0, SARIMAX:-1] | Entry Fee: 6.59 | Balance: 100473.20
+11:21:03
+PAPER TRADE EXIT PE (TARGET HIT): 475.95 → 480.90 (+1.04%) | Gross P&L: +173.25 | Exit Fee: 7.95 | Net P&L: +165.30 | Balance: 100638.51
+11:21:07
+PAPER TRADE ENTRY: Long PE @ 485.70 | Qty: 35 | Value: 16999.50 | Target: 490.56 (+2%) | SL: 97.14 (-1%) | Ensemble Conf: 0.665 | Signals [LSTM:-1, CNN:0, SARIMAX:-1] | Entry Fee: 6.61 | Balance: 100631.90
+11:23:24
+PAPER TRADE EXIT PE (TARGET HIT): 485.70 → 491.00 (+1.09%) | Gross P&L: +185.50 | Exit Fee: 7.99 | Net P&L: +177.51 | Balance: 100809.41
+11:23:29
+PAPER TRADE ENTRY: Long PE @ 492.00 | Qty: 35 | Value: 17220.00 | Target: 496.92 (+2%) | SL: 98.40 (-1%) | Ensemble Conf: 0.675 | Signals [LSTM:-1, CNN:0, SARIMAX:-1] | Entry Fee: 6.62 | Balance: 100802.79
+11:24:30
+PAPER TRADE EXIT PE (TARGET HIT): 492.00 → 512.65 (+4.20%) | Gross P&L: +722.75 | Exit Fee: 8.08 | Net P&L: +714.67 | Balance: 101517.46
