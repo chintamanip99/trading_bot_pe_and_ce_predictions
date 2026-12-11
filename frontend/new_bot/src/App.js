@@ -45,7 +45,7 @@ const App = () => {
   const fetchData = async () => {
     try {
       // ---- /status ----
-      const statusRes = await fetch('http://192.168.29.127:5000/status');
+      const statusRes = await fetch('https://composed-orientation-italia-mutual.trycloudflare.com/status');
       if (statusRes.ok) {
         const s = await statusRes.json();
 
@@ -102,7 +102,7 @@ const App = () => {
       }
 
       // ---- /trade_logs ----
-      const logsRes = await fetch('http://192.168.29.127:5000/trade_logs');
+      const logsRes = await fetch('https://composed-orientation-italia-mutual.trycloudflare.com/trade_logs');
       if (logsRes.ok) {
         const d = await logsRes.json();
 
@@ -449,7 +449,7 @@ const App = () => {
         <span>⚡ Dynamic Target/SL based on |ΔPred|</span>
         <span>🔄 Auto-refresh: {autoRefresh ? 'ON' : 'OFF'}</span>
         <span>📜 Auto-scroll: {autoScroll ? 'ON' : 'OFF'}</span>
-        <span>📡 Server: 192.168.29.2:5000</span>
+        <span>📡 Server: "https://composed-orientation-italia-mutual.trycloudflare.com"</span>
       </footer>
     </div>
   );
