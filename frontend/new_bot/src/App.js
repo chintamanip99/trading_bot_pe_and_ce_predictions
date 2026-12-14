@@ -45,7 +45,7 @@ const App = () => {
   const fetchData = async () => {
     try {
       // ---- /status ----
-      const statusRes = await fetch('https://composed-orientation-italia-mutual.trycloudflare.com/status');
+      const statusRes = await fetch('http://localhost:5000/status');
       if (statusRes.ok) {
         const s = await statusRes.json();
 
