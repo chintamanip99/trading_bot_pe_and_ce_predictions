@@ -117,7 +117,7 @@
   
   .status-metrics {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: repeat(4, 1fr);
     gap: 12px;
   }
   
@@ -265,19 +265,24 @@
     border: 1px solid rgba(139, 148, 158, 0.4);
   }
   
-  /* ---------- 4-Model Grid ---------- */
+  /* ---------- 6-Model Grid ---------- */
+  /* 6 model cards: flows by column -> [CE] [PE] [NIFTY], LSTM on top, CNN below */
   .models-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, auto);
+    grid-auto-flow: column;
     gap: 12px;
   }
-  
+
   @media (max-width: 1100px) {
     .models-grid {
       grid-template-columns: repeat(2, 1fr);
+      grid-template-rows: none;
+      grid-auto-flow: row;
     }
   }
-  
+
   @media (max-width: 640px) {
     .models-grid {
       grid-template-columns: 1fr;
