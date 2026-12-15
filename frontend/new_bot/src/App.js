@@ -102,7 +102,7 @@ const App = () => {
       }
 
       // ---- /trade_logs ----
-      const logsRes = await fetch('http://localhost:5000/trade_logs');
+      const logsRes = await fetch('http://localhost:5000/trade_logs')
       if (logsRes.ok) {
         const d = await logsRes.json();
 
