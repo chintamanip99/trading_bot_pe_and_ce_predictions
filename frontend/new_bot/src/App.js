@@ -459,7 +459,7 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import './App.css';
 
-const API_BASE = 'https://cons-insights-assume-cove.trycloudflare.com;
+const API_BASE = 'https://cons-insights-assume-cove.trycloudflare.com';
 
 // ---- default shapes -------------------------------------------------
 const LSTM_DEFAULT = { signal: 0, label: 'HOLD', confidence: 0, predictedPrice: 0, closeDiff: 0 };
