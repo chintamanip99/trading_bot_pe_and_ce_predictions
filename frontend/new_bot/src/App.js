@@ -459,7 +459,7 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import './App.css';
 
-const API_BASE = 'http://localhost:5000';
+const API_BASE = 'https://thanksgiving-introduces-attacks-often.trycloudflare.com';
 
 // ---- default shapes -------------------------------------------------
 const LSTM_DEFAULT = { signal: 0, label: 'HOLD', confidence: 0, predictedPrice: 0, closeDiff: 0 };
