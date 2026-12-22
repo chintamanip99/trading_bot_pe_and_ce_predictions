@@ -459,7 +459,7 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import './App.css';
 
-const API_BASE = 'http://192.168.29.127:5000/';
+const API_BASE = 'https://grad-lay-somerset-rand.trycloudflare.com/';
 
 // ---- default shapes -------------------------------------------------
 const LSTM_DEFAULT = { signal: 0, label: 'HOLD', confidence: 0, predictedPrice: 0, closeDiff: 0 };
